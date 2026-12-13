@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 160'>
+<g transform='translate(20,15)'>
+ <polygon points='65,2 121,34 121,98 65,130 9,98 9,34' fill='none' stroke='#0F5C63' stroke-width='9' stroke-linejoin='round'/>
+ <circle cx='65' cy='2' r='9' fill='#2BB3A3'/><circle cx='121' cy='98' r='9' fill='#2BB3A3'/><circle cx='9' cy='98' r='9' fill='#2BB3A3'/>
+ <path d='M40 92 C40 58 70 42 96 40 C96 70 78 94 48 94 Z' fill='#0F5C63'/>
+ <path d='M44 92 C58 74 72 62 88 50' stroke='#fff' stroke-width='3.5' fill='none' stroke-linecap='round'/>
+</g>
+<text x='175' y='82' font-family='Montserrat, Poppins, Arial, sans-serif' font-size='34' font-weight='700' letter-spacing='4' fill='#12333A' text-anchor='start'>SIMING ZONE</text><text x='175' y='106' font-family='Montserrat, Poppins, Arial, sans-serif' font-size='13' font-weight='500' letter-spacing='3.2' fill='#2BB3A3' text-anchor='start'>HEALTH · BEAUTY · CARE</text></svg>
