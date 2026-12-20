@@ -26,3 +26,7 @@ approval boxes (sales rep, management approval, customer stamp); "Not a tax invo
 | Aviance Octo Anti-Dandruff Shampoo | 200 ml | 55.00 | +15% |
 | E-Panthen Moisturizing Cream | 40 g | 30.00 | +15% |
 | Mebonol Healing Cream | 40 g | 55.00 | +15% |
+
+## Manufacturers (confirmed by owner, 20-12-2026)
+- ASTRIX PHARMA — Al-Kharj, Saudi Arabia: Memory Boost, Fem-Arosa
+- Brand International — Egypt: Femina, Octo, E-Panthen, Mebonol
